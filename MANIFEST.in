@@ -1,0 +1,3 @@
+include native/collision.cpp
+include tools/build_release.py
+recursive-include tests *.py

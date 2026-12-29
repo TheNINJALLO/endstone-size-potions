@@ -1,0 +1,103 @@
+1
+00:00:00,100 --> 00:00:02,050
+Watch the post on the left.
+
+2
+00:00:02,050 --> 00:00:05,850
+That’s normal size, half size, and double.
+
+3
+00:00:05,850 --> 00:00:08,950
+To make a size potion, open chat as an operator
+
+4
+00:00:08,950 --> 00:00:10,920
+and type /sp.
+
+5
+00:00:11,000 --> 00:00:14,250
+Pick a size, then choose who gets it.
+
+6
+00:00:14,300 --> 00:00:17,960
+Set the number of bottles and press Give.
+
+7
+00:00:18,100 --> 00:00:20,400
+For a size between presets,
+
+8
+00:00:20,400 --> 00:00:23,000
+enter a number in the custom field.
+
+9
+00:00:23,000 --> 00:00:25,250
+I’ll type 0.6.
+
+10
+00:00:25,250 --> 00:00:26,950
+That replaces my first choice.
+
+11
+00:00:27,000 --> 00:00:30,850
+To share a potion, drop the bottle for another player.
+
+12
+00:00:30,850 --> 00:00:33,200
+They can pick it up and drink it.
+
+13
+00:00:33,200 --> 00:00:35,970
+No special permissions needed by default.
+
+14
+00:00:36,050 --> 00:00:38,100
+Hold Use to drink.
+
+15
+00:00:38,100 --> 00:00:40,550
+Make sure there’s room to grow.
+
+16
+00:00:40,550 --> 00:00:43,300
+To preview the same sizes instantly,
+
+17
+00:00:43,300 --> 00:00:46,300
+admins can use the /playersize command.
+
+18
+00:00:46,300 --> 00:00:48,700
+Here’s half size for two minutes.
+
+19
+00:00:48,700 --> 00:00:50,400
+Now let’s try double.
+
+20
+00:00:50,400 --> 00:00:53,920
+Check your timer with /sp status.
+
+21
+00:00:54,000 --> 00:00:56,650
+Potions last five minutes by default.
+
+22
+00:00:56,650 --> 00:00:59,800
+Drink milk or a normal potion to reset early.
+
+23
+00:00:59,800 --> 00:01:02,900
+Setting up your own server? Stop it first.
+
+24
+00:01:02,950 --> 00:01:05,500
+Put the Linux wheel in the plugins folder,
+
+25
+00:01:05,500 --> 00:01:07,730
+and keep your existing potion key.
+
+26
+00:01:07,730 --> 00:01:11,940
+Restart, then run /sp doctor to check your setup.

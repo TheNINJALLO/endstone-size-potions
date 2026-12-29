@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.so binary
+*.jpg binary
+*.whl binary
+*.mp4 binary
+*.zip binary

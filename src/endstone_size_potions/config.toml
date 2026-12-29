@@ -1,0 +1,28 @@
+# Resize the player's body on supported Linux x86_64 servers.
+# Set false for visual changes only. Camera height and reach stay unchanged.
+native_collision = true
+
+# Everyone can drink signed bottles, including ones picked up from other players.
+# Set true to enforce ninjos.sizepotions.use on the drinker.
+require_use_permission = false
+
+shrink_scale = 0.5
+growth_scale = 2.0
+duration_seconds = 300
+minimum_scale = 0.25
+maximum_scale = 4.0
+cooldown_seconds = 2
+
+# Restart/reload always clears all active effects. No effect state is written to disk.
+# With reset_on_quit=false, an unexpired effect resumes on reconnect in this process.
+reset_on_death = true
+reset_on_quit = true
+milk_resets = true
+
+# Off by default to avoid fighting your other action-bar plugins.
+show_action_bar = false
+
+# These are server ticks; 20 ticks is normally about one second.
+refresh_ticks = 40
+reset_retries_ticks = 40
+max_give_amount = 36

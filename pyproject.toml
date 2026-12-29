@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "endstone-size-potions"
+dynamic = ["version"]
+description = "NinjOS Size Potions for Endstone with a size picker and Linux collision scaling"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "NinjOS" }]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+]
+
+[project.entry-points.endstone]
+size-potions = "endstone_size_potions.plugin:SizePotionsPlugin"
+
+[project.optional-dependencies]
+test = ["endstone==0.11.18", "pytest>=8"]
+
+[tool.setuptools.dynamic]
+version = { attr = "endstone_size_potions.__version__" }
+
+[tool.setuptools.package-data]
+endstone_size_potions = ["config.toml", "native/*.so"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["endstone_size_potions*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
