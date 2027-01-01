@@ -1,8 +1,8 @@
 # Build and verify
 
-[Overview](../README.md) · [Verification history](../TEST_RESULTS.md) · [Release files](https://github.com/TheNINJALLO/endstone-size-potions/releases/tag/v1.0.1)
+[Overview](../README.md) · [Verification history](../TEST_RESULTS.md) · [Release files](https://github.com/TheNINJALLO/endstone-size-potions/releases/tag/v1.0.2)
 
-The source tree contains the Python plugin and the Linux x86_64 collision bridge. The published wheel contains both. Server operators can install the [release wheel](https://github.com/TheNINJALLO/endstone-size-potions/releases/download/v1.0.1/endstone_size_potions-1.0.1-py3-none-linux_x86_64.whl) directly.
+The source tree contains the Python plugin and the Linux x86_64 collision bridge. The published wheel contains both. Server operators can install the [release wheel](https://github.com/TheNINJALLO/endstone-size-potions/releases/download/v1.0.2/endstone_size_potions-1.0.2-py3-none-linux_x86_64.whl) directly.
 
 ## Development build
 
@@ -11,7 +11,7 @@ From the repository root, use a fresh Python 3.12 virtual environment.
 ```sh
 python3.12 -m venv .venv
 . .venv/bin/activate
-python -m pip install "endstone==0.11.18" "pytest>=8" build "setuptools>=77" wheel "ziglang==0.14.1"
+python -m pip install "endstone==0.11.19" "pytest>=8" build "setuptools>=77" wheel "ziglang==0.14.1"
 python tools/build_release.py
 python -m pytest -q
 ```
@@ -20,9 +20,9 @@ The script rebuilds `src/endstone_size_potions/native/libninjos_size_collision.s
 
 ## Compatibility
 
-[Endstone v0.11.18](https://github.com/EndstoneMC/endstone/releases/tag/v0.11.18) supplies BDS 26.71. The [Bedrock protocol changelog](https://mojang.github.io/bedrock-protocol-docs/changelog/) lists protocol 2259 for 26.70 and 26.71. The packet writer reuses the older layout only for the metadata and packet prefixes it handles. Unsupported protocols block sizing.
+[Endstone v0.11.19](https://github.com/EndstoneMC/endstone/releases/tag/v0.11.19) supplies BDS 26.71. The [Bedrock protocol changelog](https://mojang.github.io/bedrock-protocol-docs/changelog/) lists protocol 2259 for 26.70 and 26.71. The packet writer reuses the older layout only for the metadata and packet prefixes it handles. Unsupported protocols block sizing.
 
-The native player lookup follows [Endstone's ILevel declaration](https://github.com/EndstoneMC/endstone/blob/d90d27a2add4991c5fd24c6440bf80f3bedc92e5/src/bedrock/world/level/level_interface.h). The backend checks the build, protocol, functions and thread before using native code. Profiles for 0.11.10 / 26.45 and 0.11.11 / 26.51 are retained. The current release targets 0.11.18 / 26.71.
+The native player lookup follows [Endstone's ILevel declaration](https://github.com/EndstoneMC/endstone/blob/25983c3ab0504aff5f6eaa0b08b3b50693db3c28/src/bedrock/world/level/level_interface.h). The backend checks the build, protocol, functions and thread before using native code. Profiles for 0.11.10 / 26.45, 0.11.11 / 26.51 and 0.11.18 / 26.71 are retained. The current release targets 0.11.19 / 26.71.
 
 ## Check a deployment
 

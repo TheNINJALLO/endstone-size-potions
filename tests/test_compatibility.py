@@ -14,6 +14,8 @@ from endstone_size_potions.protocol import (
 
 
 @pytest.mark.parametrize("version,server,protocol,slot", [
+    ("0.11.19", "1.26.71.1", 2259, 76),
+    ("0.11.19", "26.71", 2259, 76),
     ("0.11.18", "1.26.71.1", 2259, 76),
     ("0.11.18", "26.71", 2259, 76),
     ("0.11.11", "1.26.51", 2193, 75),
@@ -23,6 +25,15 @@ def test_native_profiles(version, server, protocol, slot):
     assert select_native_profile(version, server, protocol).lookup_slot == slot
     assert client_matches_protocol(server, protocol)
     assert resolve_wire_protocol(protocol) == 2168
+
+
+def test_new_sdk_profile_is_bound_to_the_reviewed_build():
+    profile = select_native_profile("0.11.19", "26.71", 2259)
+    assert profile.source_commit == "25983c3ab0504aff5f6eaa0b08b3b50693db3c28"
+    for runtime in [("0.11.19", "26.70", 2259), ("0.11.19", "26.71", 2193),
+                    ("0.11.20", "26.71", 2259), ("0.11.19", "26.71", 2259.0)]:
+        with pytest.raises(ValueError):
+            select_native_profile(*runtime)
 
 
 def test_protocol_and_native_abi_are_distinct():

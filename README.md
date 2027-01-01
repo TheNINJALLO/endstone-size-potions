@@ -2,7 +2,7 @@
 
 Give players shrink, growth and reset potions on a Minecraft Bedrock server. Type **`/sp`** to pick a size, an online player and a bottle count. Anyone can drink a valid bottle dropped by a friend with the default settings.
 
-**[Download 1.0.1 for Linux x86_64](https://github.com/TheNINJALLO/endstone-size-potions/releases/download/v1.0.1/endstone_size_potions-1.0.1-py3-none-linux_x86_64.whl)** · [Release notes](https://github.com/TheNINJALLO/endstone-size-potions/releases/tag/v1.0.1) · [Commands and permissions](COMMANDS.md) · [Configuration](docs/CONFIGURATION.md)
+**[Download 1.0.2 for Linux x86_64](https://github.com/TheNINJALLO/endstone-size-potions/releases/download/v1.0.2/endstone_size_potions-1.0.2-py3-none-linux_x86_64.whl)** · [Release notes](https://github.com/TheNINJALLO/endstone-size-potions/releases/tag/v1.0.2) · [Commands and permissions](COMMANDS.md) · [Configuration](docs/CONFIGURATION.md)
 
 [![Watch the 72-second Size Potions guide. The same Bedrock player at half, normal and double size.](docs/walkthrough.jpg)](https://github.com/TheNINJALLO/endstone-size-potions/releases/download/v1.0.1/Size-Potions-How-To.mp4)
 
@@ -14,17 +14,17 @@ The guide shows the in-game picker at **0:06**, custom sizes at **0:18**, sharin
 
 | Component | Release target |
 | --- | --- |
-| Server | [Endstone 0.11.18](https://github.com/EndstoneMC/endstone/releases/tag/v0.11.18) with Bedrock Dedicated Server 1.26.71.1 |
+| Server | [Endstone 0.11.19](https://github.com/EndstoneMC/endstone/releases/tag/v0.11.19) with Bedrock Dedicated Server 1.26.71.1 |
 | Platform | Linux x86_64 with the collision library included in the wheel |
 | Clients | Bedrock 26.70 or 26.71 on protocol 2259 |
 | Client setup | No resource pack, client mod or extra item pack needed |
 
 1. If upgrading, move players into open space and restore normal size. Stop the server and back up `plugins/size_potions/`.
-2. Download the [wheel](https://github.com/TheNINJALLO/endstone-size-potions/releases/download/v1.0.1/endstone_size_potions-1.0.1-py3-none-linux_x86_64.whl) and place it in `plugins/`. Remove older Size Potions wheels. Leave the new `.whl` file intact.
+2. Download the [wheel](https://github.com/TheNINJALLO/endstone-size-potions/releases/download/v1.0.2/endstone_size_potions-1.0.2-py3-none-linux_x86_64.whl) and place it in `plugins/`. Remove older Size Potions wheels. Leave the new `.whl` file intact.
 3. **Keep your original `potion-key.txt` and `config.toml`.** Existing bottles need the signing key from the server that issued them.
 4. Start the server and run `/sp doctor` as an operator. Check that the writer is ready and that drinking access and native collision mode match your settings.
 
-For a fresh installation, the plugin creates its data folder on first start. Release downloads include [SHA-256 checksums](https://github.com/TheNINJALLO/endstone-size-potions/releases/download/v1.0.1/SHA256SUMS.txt).
+For a fresh installation, the plugin creates its data folder on first start. Release downloads include [SHA-256 checksums](https://github.com/TheNINJALLO/endstone-size-potions/releases/download/v1.0.2/SHA256SUMS.txt).
 
 ## Give your first potion
 
@@ -43,7 +43,7 @@ Effects last five minutes by default. Wait two seconds between size-changing dri
 | Check personal status and help | Everyone with `ninjos.sizepotions.command` |
 | Create bottles, change sizes directly or manage settings | Operators and players with `ninjos.sizepotions.admin` |
 
-Version 1.0.1 skips the `ninjos.sizepotions.use` check unless `require_use_permission = true`. Existing configurations without that line allow sharing. To restrict drinking, [enable the check and set group permissions](docs/CONFIGURATION.md). Players can receive potions without becoming operators.
+Version 1.0.2 skips the `ninjos.sizepotions.use` check unless `require_use_permission = true`. Existing configurations without that line allow sharing. To restrict drinking, [enable the check and set group permissions](docs/CONFIGURATION.md). Players can receive potions without becoming operators.
 
 ## Quick commands
 
@@ -63,7 +63,7 @@ Start standing on dry ground. On supported Linux builds the plugin scales standi
 
 - **A reset is pending.** Move into open space. If necessary, an admin can use `/sp rescue "Player Name"` to try the saved starting location.
 - **The player looks smaller but still collides at normal size.** Check `/sp doctor`. If native checks fail, the plugin logs the reason and keeps visual sizing on supported protocols. Set `native_collision = false` for that mode intentionally.
-- **A dropped bottle is denied.** Confirm version 1.0.1 and the drinking rule with `/sp doctor`. A signature error points to a changed bottle or missing original key. An unsupported protocol blocks sizing.
+- **A dropped bottle is denied.** Confirm version 1.0.2 and the drinking rule with `/sp doctor`. A signature error points to a changed bottle or missing original key. An unsupported protocol blocks sizing.
 
 ## Project
 

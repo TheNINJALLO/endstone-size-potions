@@ -1,3 +1,9 @@
+# Size Potions 1.0.2 verification
+
+The 0.11.19 and 0.11.18 SDK revisions have the same `ILevel` declaration. The 0.11.19 profile uses player lookup slot 76. Tests cover both server version strings, SDK selection and rejection of unsupported combinations.
+
+The [release workflow](https://github.com/TheNINJALLO/endstone-size-potions/actions/workflows/release.yml) checks the source and installed wheel, then starts the packaged plugin in Linux BDS and requires `/sp doctor` to report the native backend bound. See `runtime-check.json` in the release for the tested wheel hash. Connected-player measurements below apply to their original versions.
+
 # Size Potions 1.0.1 verification
 
 Wheel SHA-256 `91b50c1441e535e48e86b40b823c457abf5cad19dc64e2a564cf9a4ff1c7cd10`.
