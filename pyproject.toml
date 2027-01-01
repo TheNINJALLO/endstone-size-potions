@@ -21,7 +21,7 @@ classifiers = [
 size-potions = "endstone_size_potions.plugin:SizePotionsPlugin"
 
 [project.optional-dependencies]
-test = ["endstone==0.11.18", "pytest>=8"]
+test = ["endstone==0.11.19", "pytest>=8"]
 
 [tool.setuptools.dynamic]
 version = { attr = "endstone_size_potions.__version__" }

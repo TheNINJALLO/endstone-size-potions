@@ -8,6 +8,7 @@ import re
 ENDSTONE_01110_COMMIT = "8f84d6f5b556916597ed5b6b71329b2ed3ca8fc8"
 ENDSTONE_01111_COMMIT = "37b395378d91d6d20f1c52bf9d79dbd20e152458"
 ENDSTONE_01118_COMMIT = "d90d27a2add4991c5fd24c6440bf80f3bedc92e5"
+ENDSTONE_01119_COMMIT = "25983c3ab0504aff5f6eaa0b08b3b50693db3c28"
 
 
 @dataclass(frozen=True)
@@ -28,6 +29,7 @@ NATIVE_PROFILES = (
     NativeProfile("0.11.10", 45, 2169, ENDSTONE_01110_COMMIT),
     NativeProfile("0.11.11", 51, 2193, ENDSTONE_01111_COMMIT),
     # getRuntimeStrictEntity was inserted before getRuntimePlayer in ILevel.
+    NativeProfile("0.11.19", 71, 2259, ENDSTONE_01119_COMMIT, lookup_slot=76),
     NativeProfile("0.11.18", 71, 2259, ENDSTONE_01118_COMMIT, lookup_slot=76),
 )
 
@@ -52,7 +54,7 @@ def select_native_profile(endstone: str, minecraft: str, protocol: int) -> Nativ
         f"Unsupported native server combination: Endstone {endstone}, "
         f"BDS {minecraft}, protocol {protocol}. Supported native pairs: "
         "0.11.10 + BDS 26.45 / 2169, 0.11.11 + BDS 26.51 / 2193, "
-        "0.11.18 + BDS 26.71 / 2259. Use the BDS supplied with Endstone."
+        "0.11.18 or 0.11.19 + BDS 26.71 / 2259. Use the BDS supplied with Endstone."
     )
 
 
