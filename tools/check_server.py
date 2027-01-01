@@ -25,6 +25,7 @@ def digest(path):
 
 
 def check(server, version):
+    (server / "plugins").mkdir(exist_ok=True)
     (server / "server.properties").write_text(
         "level-name=SizeTest\nlevel-type=FLAT\nserver-port=39624\nserver-portv6=39625\n"
         "enable-lan-visibility=false\nemit-server-telemetry=false\ntransport=nethernet\n"
